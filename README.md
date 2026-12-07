@@ -5,6 +5,35 @@ SatQuery AI is an Agentic AI-based project developed to analyse and interpret sa
 
 Developed as part of the Smart India Hackathon (SIH), our team built a working prototype and presented it to the judges.
 
+## Hackathon Details
+
+- **Event:** Smart India Hackathon 2026
+- **Problem Statement ID:** SIH26167
+- **Problem Statement:** SatQuery AI – An Interactive Vision-Language Assistant for Multimodal Remote Sensing Image Analysis through Text Queries
+- **Organisation:** ISRO / Space Applications Centre
+- **Theme:** Space Technology
+- **Team Name:** Terrabyte
+
+## Core Project Capabilities
+
+The solution presented by our team focused on four major capabilities:
+
+1. **Scene Description & Visual Question Answering:** Understanding satellite images and answering questions about them.
+2. **Text-guided Grounding:** Identifying specific objects or regions based on text queries.
+3. **Change Detection:** Analysing geographical changes across images captured at different times.
+4. **Optical–SAR Fusion:** Exploring combined analysis of optical and Synthetic Aperture Radar imagery.
+
+## Technical Approach
+
+The technical architecture presented in our SIH presentation included:
+
+- **AI/ML:** PyTorch, PEFT, LoRA and QLoRA.
+- **Vision Models:** SigLIP ViT and Qwen2-VL.
+- **Geospatial Processing:** GDAL and Rasterio.
+- **Backend:** FastAPI and Redis.
+- **Frontend:** React and OpenLayers.
+- **Deployment:** Docker and ONNX Runtime.
+
 ## Problem Statement
 Analysing satellite imagery and identifying geographical changes over time can be challenging. Extracting meaningful information from satellite data requires efficient analysis and interpretation.
 
