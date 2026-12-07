@@ -62,3 +62,9 @@ SatQuery AI explores the use of Agentic AI to simplify satellite image analysis 
 - **Domain:** Agentic AI
 - **Focus Area:** Satellite Imagery Analysis
 - **Project Type:** Team Project
+
+## Project Presentation
+
+Our SIH 2026 project presentation contains the proposed solution, technical architecture, methodology, feasibility and potential impact.
+
+📊 [View SatQuery AI – SIH Presentation](./SatQuery-AI-SIH-Presentation.pptx)
