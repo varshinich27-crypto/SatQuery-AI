@@ -1,2 +1,35 @@
-# SatQuery-AI
-Agentic AI-based satellite imagery analysis and question-answering project developed for Smart India Hackathon (SIH).
+# SatQuery AI – Smart India Hackathon (SIH)
+
+## About the Project
+SatQuery AI is an Agentic AI-based project developed to analyse and interpret satellite imagery. The project aims to make satellite data easier to understand by allowing users to ask questions about satellite images and obtain meaningful insights.
+
+Developed as part of the Smart India Hackathon (SIH), our team built a working prototype and presented it to the judges.
+
+## Problem Statement
+Analysing satellite imagery and identifying geographical changes over time can be challenging. Extracting meaningful information from satellite data requires efficient analysis and interpretation.
+
+## Our Solution
+SatQuery AI explores the use of Agentic AI to simplify satellite image analysis and interpretation.
+
+## Key Features
+- Question answering over satellite imagery.
+- Geographical change detection over time.
+- Interpretation of satellite images.
+- Exploration of Optical and Synthetic Aperture Radar (SAR) data integration.
+
+## Project Development
+- Collaborated with a team to develop a working prototype.
+- Explored AI-based satellite imagery analysis.
+- Contributed to the project development and solution presentation.
+- Presented the prototype and explained the solution to SIH judges.
+
+## Future Scope
+- Improved satellite image interpretation.
+- Enhanced geographical change detection.
+- Integration of multiple satellite data sources.
+
+## Project Details
+- **Event:** Smart India Hackathon (SIH)
+- **Domain:** Agentic AI
+- **Focus Area:** Satellite Imagery Analysis
+- **Project Type:** Team Project
