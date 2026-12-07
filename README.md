@@ -11,12 +11,12 @@ Analysing satellite imagery and identifying geographical changes over time can b
 ## Our Solution
 SatQuery AI explores the use of Agentic AI to simplify satellite image analysis and interpretation.
 
-## Key Features
+## Project Focus Areas 
 - Question answering over satellite imagery.
 - Geographical change detection over time.
 - Interpretation of satellite images.
-- Exploration of Optical and Synthetic Aperture Radar (SAR) data integration.
-
+- Explored the integration of Optical and Synthetic Aperture Radar (SAR) data for improved analysis.
+  
 ## Project Development
 - Collaborated with a team to develop a working prototype.
 - Explored AI-based satellite imagery analysis.
